@@ -1,0 +1,18 @@
+[build-system]
+requires = ["setuptools", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "estate-quant"
+version = '2.0.0'
+description = 'Pro-level Zillow and North American real estate data extraction engine'
+authors = [
+  { name="EstateQuant Contributor", email="pro@example.com" },
+]
+readme= "README.md"
+license = { text = "MIT" }
+keywords=['zillow', 'real-estate', 'investor', 'scraper', 'crawler', 'quant']
+dependencies=['bs4','requests','curl_cffi','pydantic']
+
+[project.urls]
+Homepage='https://github.com/estate-quant/estate-quant'
